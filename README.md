@@ -77,6 +77,6 @@ unrelated to anonymization.
 
 ## Provenance
 
-Synced from commit `95335a01067e2b0a24b0f42773c08b5b89b9c729` on `2026-10-10`, by a GitHub Action that runs on every
+Synced from commit `462170af6bf2e6981ae7e7b3fad2d7ef80f0956a` on `2026-12-21`, by a GitHub Action that runs on every
 push to `main` touching these two files. No manual step between a code change and this
 repository updating.
